@@ -9,14 +9,14 @@
 
 /* Entrada escalonada */
 .rise { animation: rise .8s var(--ease) both; animation-delay: var(--d, 0ms); }
-@keyframes rise { from { opacity: 0; transform: translateY(22px) scale(.985); filter: blur(4px); } }
+@keyframes rise { from { opacity: 0; transform: translateY(22px) scale(.985); } }
 .no-anim *, .no-anim *::before, .no-anim *::after { animation: none !important; }
 
 /* Card com brilho que segue o cursor */
 .card {
   --mx: 50%; --my: 0%;
   position: relative; overflow: hidden; padding: 22px; border-radius: var(--radius); border: 1px solid var(--border);
-  background: linear-gradient(160deg, rgba(255,255,255,.065), rgba(255,255,255,.02)); backdrop-filter: blur(14px);
+  background: linear-gradient(160deg, rgba(255,255,255,.075), rgba(255,255,255,.03));
   transition: border-color .35s, transform .45s var(--ease);
 }
 .card::before { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0; transition: opacity .4s; background: radial-gradient(420px circle at var(--mx) var(--my), rgba(var(--accent-rgb), .13), transparent 60%); }
