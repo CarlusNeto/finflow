@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-mode="personal">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>FinFlow · Gestão financeira pessoal e corporativa</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+  <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+
+  <div class="app">
+    <div class="main">
+      <header class="topbar">
+        <div class="head-l">
+          <a class="brand" href="#/dashboard" aria-label="FinFlow, ir para o painel">
+        <span class="brand-mark"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><path d="M6 22c4 0 4-12 10-12s6 12 10 12" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg></span>
+        <span class="brand-name">FinFlow</span>
+      </a>
+          <div class="title-wrap">
+          <h1 id="pageTitle">Painel</h1>
+          <p id="pageSub"></p>
+          </div>
+        </div>
+        <div class="top-actions">
+          <label class="period" for="period">
+            <span class="sr-only">Período</span>
+            <select id="period">
+              <option value="month">Este mês</option>
+              <option value="3m">Últimos 3 meses</option>
+              <option value="12m">Últimos 12 meses</option>
+            </select>
+          </label>
+          <div class="mode-switch" id="modeSwitch" role="group" aria-label="Alternar entre pessoal e corporativo">
+            <span class="thumb" aria-hidden="true"></span>
+            <button type="button" data-mode="personal" aria-pressed="true"><span class="mi" data-icon="user"></span>Pessoal</button>
+            <button type="button" data-mode="business" aria-pressed="false"><span class="mi" data-icon="building"></span>Corporativo</button>
+          </div>
+          <button class="btn primary" id="newTx" type="button" data-action="new-tx"><span class="mi" data-icon="plus"></span><span class="lbl">Novo lançamento</span></button>
+        </div>
+      </header>
+      <main id="view" tabindex="-1"></main>
+    </div>
+  </div>
+
+  <div class="dock-wrap">
+    <nav id="nav" class="dock" aria-label="Navegação principal"></nav>
+    <span class="dock-sep" aria-hidden="true"></span>
+    <button class="dock-i" id="dataBtn" type="button" aria-haspopup="true" aria-expanded="false" aria-label="Dados e backup"><span class="mi" data-icon="download"></span><span class="tag">Dados e backup</span></button>
+    <div class="data-menu" id="dataMenu" role="menu">
+      <p>Seus dados ficam salvos somente neste navegador.</p>
+      <button class="link-btn" role="menuitem" data-action="backup-export" type="button">Salvar backup (arquivo)</button>
+      <button class="link-btn" role="menuitem" data-action="backup-import" type="button">Carregar backup</button>
+      <input id="backupFile" type="file" accept=".json,application/json" hidden>
+      <button class="link-btn" role="menuitem" data-action="reset" type="button">Restaurar dados de exemplo</button>
+    </div>
+  </div>
+
+  <dialog id="dlg" aria-labelledby="dlgTitle"><form id="dlgForm" method="dialog" novalidate></form></dialog>
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+  <div id="tip" class="tip" role="tooltip"></div>
+
+  <script src="js/util.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/selectors.js"></script>
+  <script src="js/fx.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/views-shared.js"></script>
+  <script src="js/views-personal.js"></script>
+  <script src="js/views-business.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
