@@ -7,6 +7,7 @@
   <title>FinFlow · Gestão financeira pessoal e corporativa</title>
   <link rel="stylesheet" href="css/styles.css">
   <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/agent.css">
 </head>
 <body>
   <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
@@ -48,6 +49,7 @@
   <div class="dock-wrap">
     <nav id="nav" class="dock" aria-label="Navegação principal"></nav>
     <span class="dock-sep" aria-hidden="true"></span>
+    <button class="dock-i agent-btn" id="agentBtn" type="button" aria-expanded="false" aria-controls="agent" aria-label="Assistente de IA"><span class="mi" data-icon="spark"></span><span class="tag">Assistente IA</span></button>
     <button class="dock-i" id="dataBtn" type="button" aria-haspopup="true" aria-expanded="false" aria-label="Dados e backup"><span class="mi" data-icon="download"></span><span class="tag">Dados e backup</span></button>
     <div class="data-menu" id="dataMenu" role="menu">
       <p>Seus dados ficam salvos somente neste navegador.</p>
@@ -63,11 +65,14 @@
   <div id="tip" class="tip" role="tooltip"></div>
 
   <script src="js/util.js"></script>
+  <script src="js/config.js"></script>
   <script src="js/store.js"></script>
   <script src="js/selectors.js"></script>
   <script src="js/fx.js"></script>
   <script src="js/charts.js"></script>
   <script src="js/ui.js"></script>
+  <script src="js/agent-tools.js"></script>
+  <script src="js/agent.js"></script>
   <script src="js/views-shared.js"></script>
   <script src="js/views-personal.js"></script>
   <script src="js/views-business.js"></script>

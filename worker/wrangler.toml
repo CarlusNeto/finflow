@@ -1,0 +1,11 @@
+name = "finflow-agent"
+main = "worker.js"
+compatibility_date = "2026-01-01"
+
+[vars]
+# Sites autorizados a usar o agente (separe por vírgula).
+ALLOWED_ORIGINS = "https://carlusneto.github.io"
+# Modelo usado. Para gastar menos, troque por "claude-haiku-5-5".
+MODEL = "claude-sonnet-5-5"
+
+# A chave NÃO fica aqui. Cadastre com:  npx wrangler secret put ANTHROPIC_API_KEY
