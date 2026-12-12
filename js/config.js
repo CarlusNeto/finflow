@@ -3,5 +3,5 @@
 // Exemplo: 'https://finflow-agent.SEU-USUARIO.workers.dev'
 window.FC = window.FC || {};
 FC.config = {
-  agentUrl: '',
+  agentUrl: 'https://finflow-agent.carlos-neto-966.workers.dev',
 };
