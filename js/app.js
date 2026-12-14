@@ -196,7 +196,6 @@
     UI.initDialog();
     FC.fx.initGlow();
     initDock();
-    FC.agent.init();
     bindEvents();
     ST.subscribe(scheduleRender);
     renderAll(true);
